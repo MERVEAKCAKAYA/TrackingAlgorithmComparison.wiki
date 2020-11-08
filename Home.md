@@ -160,11 +160,15 @@ büyük ölçekli değişikliklere sahip video dizileri için bir sorun olabilir
 
 <p><b>workon cv</b> komutunu girip opencv'yi aktif hale getiriniz.</p>
 <img src="https://github.com/MERVEAKCAKAYA/ComparisonImages/blob/main/2020-11-05-164903_1600x900_scrot.png?raw=true"></img>
+
 <br></br>
+
 <p><b>python track2.py</b> komutunu girip kodu Python2'de çalıştırınız.Açılan kamerada takip edilecek nesneyi dikdörtgen içerisine alıp space tuşuna basın. Takip işlemi başlamıştır.</p>
 <img src="https://github.com/MERVEAKCAKAYA/ComparisonImages/blob/main/2020-11-05-164927_1600x900_scrot.png?raw=true"></img>
 <img src="https://github.com/MERVEAKCAKAYA/ComparisonImages/blob/main/2020-11-05-164935_1600x900_scrot.png?raw=true"></img>
 <img src="https://github.com/MERVEAKCAKAYA/ComparisonImages/blob/main/2020-11-05-164956_1600x900_scrot.png?raw=true"></img>
+
+<br></br>
 
 <p>Kodu Python3'te çalıştırmayı da deneyebilirsiniz. Bunun için <b>python3 track2.py</b> komutunu girmeniz yeterli olacaktır.</p>
 <img src="https://github.com/MERVEAKCAKAYA/ComparisonImages/blob/main/2020-11-05-165033_1600x900_scrot.png?raw=true"></img>
