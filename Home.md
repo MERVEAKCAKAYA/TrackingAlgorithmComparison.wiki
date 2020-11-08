@@ -170,7 +170,10 @@ büyük ölçekli değişikliklere sahip video dizileri için bir sorun olabilir
 <img src="https://github.com/MERVEAKCAKAYA/ComparisonImages/blob/main/2020-11-05-165033_1600x900_scrot.png?raw=true"></img>
 
 <b>5- KAYNAKÇA</b>
-[1] https://missinglink.ai/guides/computer-vision/object-tracking-deep-learning/
-[2] https://dergipark.org.tr/tr/download/article-file/384735
-[3] https://www.learnopencv.com/object-tracking-using-opencv-cpp-python/
-[4] file:///C:/Users/merve/Downloads/applsci-09-03336.pdf
+<p>[1] https://missinglink.ai/guides/computer-vision/object-tracking-deep-learning/</p>
+<p>[2] https://dergipark.org.tr/tr/download/article-file/384735</p>
+<p>[3] https://www.learnopencv.com/object-tracking-using-opencv-cpp-python/</p>
+<p>[4] file:///C:/Users/merve/Downloads/applsci-09-03336.pdf</p>
+
+
+
