@@ -168,6 +168,7 @@ büyük ölçekli değişikliklere sahip video dizileri için bir sorun olabilir
 
 <p>Kodu Python3'te çalıştırmayı da deneyebilirsiniz. Bunun için <b>python3 track2.py</b> komutunu girmeniz yeterli olacaktır.</p>
 <img src="https://github.com/MERVEAKCAKAYA/ComparisonImages/blob/main/2020-11-05-165033_1600x900_scrot.png?raw=true"></img>
+<br></br>
 
 <b>5- KAYNAKÇA</b>
 <p>[1] https://missinglink.ai/guides/computer-vision/object-tracking-deep-learning/</p>
